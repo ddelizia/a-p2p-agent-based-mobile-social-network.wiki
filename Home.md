@@ -40,14 +40,14 @@
   * File is divided in parts (Due to ACLMessage content length limits) and sent to the requester 
   * Requester keeps track of the parts and merge the parts
 
-== Search Content ==
+#Search Content
   * Search content based on taxonomies (tags)
   * Broadcast search to friends
   * Search is implemented in the destination request node
   * Asynchronous reception of notifications
   * Download attached content file
 
-== Notification Area ==
+#Notification Area
   * When you receive a message/content you got a notification
   * Clicking on the notification you can see the content
   * Once you see the message/content the data are deleted (due to save memory)
