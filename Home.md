@@ -13,7 +13,7 @@
   * Manager listen at the container events and informs the devices (Joins/Lefts)
   * All the others functionalities (search, friend management, friend discovery...) are implemented on the device side
 
-http://a-p2p-agent-based-mobile-social-network.googlecode.com/files/apabmsn_en_mvc_architecture.png
+![JAMPS Architecture](http://a-p2p-agent-based-mobile-social-network.googlecode.com/files/apabmsn_en_mvc_architecture.png)
 
 #LogIn and LogOut
   * Subscription to the server manager
